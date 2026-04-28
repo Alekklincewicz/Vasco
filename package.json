@@ -1,0 +1,9 @@
+{
+  "name": "vasco-proxy",
+  "version": "1.0.0",
+  "description": "Vasco deal fit analyzer — DeepSeek API proxy",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
